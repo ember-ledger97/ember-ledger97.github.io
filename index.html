@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥镥六六网_数字生活资讯与品牌服务_镥镥六六网官网</title>
+<meta name="description" content="镥镥六六网是一个专注数字生活资讯与品牌服务的平台，提供行业观察、实用指南与社群服务，镥镥六六网致力于让每一次浏览都有收获。">
+<meta name="keywords" content="镥镥六六网,数字生活资讯,品牌服务,行业观察,实用指南">
+<meta name="theme-color" content="#1d4e89">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.lu66wang.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "镥镥六六网",
+  "alternateName": "镥镥六六网",
+  "url": "https://www.lu66wang.com/",
+  "description": "镥镥六六网是专注数字生活资讯与品牌服务的平台，提供行业观察、实用指南与社群服务。",
+  "foundingDate": "2019-06-06",
+  "slogan": "让每一次浏览都有收获",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@lu66wang.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "镥镥六六网",
+  "url": "https://www.lu66wang.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lu66wang.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-2:#2f7fb5;
+  --brand-soft:#e6eef7;
+  --accent:#e8833a;
+  --accent-soft:#fdf1e7;
+  --ink:#17232f;
+  --ink-2:#3c4c5c;
+  --ink-3:#68798b;
+  --line:#d7e0ea;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(29,78,137,.08);
+  --shadow-lg:0 18px 44px rgba(29,78,137,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .72rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  color:var(--ink);border-radius:9px;padding:.45rem .7rem;font-size:.88rem;
+  align-items:center;gap:.4rem;
+}
+.nav-toggle .bars{display:inline-block;width:16px;height:2px;background:currentColor;position:relative}
+.nav-toggle .bars::before,.nav-toggle .bars::after{
+  content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor;
+}
+.nav-toggle .bars::before{top:-5px}
+.nav-toggle .bars::after{top:5px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 85% -10%, rgba(47,127,181,.20), transparent 60%),
+    radial-gradient(700px 340px at 0% 110%, rgba(232,131,58,.14), transparent 65%),
+    linear-gradient(180deg,#eef4fb,#f7fafd);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;
+  align-items:center;padding:3.4rem 0 3.2rem;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  font-size:.8rem;font-weight:600;padding:.32rem .72rem;border-radius:999px;
+  margin-bottom:1rem;
+}
+.kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.85rem,4.6vw,2.9rem);color:var(--ink);margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lede{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(29,78,137,.24)}
+.btn-primary:hover{background:#173f70;color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding:0;list-style:none}
+.hero-stats li{min-width:6.5rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.65rem .9rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.83rem;color:var(--ink-2);
+}
+.hero-badge b{color:var(--brand);font-size:1rem;display:block;line-height:1.3}
+.hero-badge .ring{
+  width:34px;height:34px;border-radius:50%;flex:none;
+  background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:.8rem;
+}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.eyebrow{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--ink)}
+.section-head p{color:var(--ink-3);margin-bottom:0}
+
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-field{flex:1 1 15rem;display:flex;align-items:center;gap:.55rem;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem}
+.search-field input{border:0;background:transparent;flex:1;font-size:.94rem;color:var(--ink);outline:none;min-width:0}
+.search-field svg{flex:none;color:var(--ink-3)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .85rem;font-size:.85rem;font-weight:500;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.85rem;color:var(--ink-3);margin-left:auto}
+
+/* cards */
+.card-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd3e8}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(255,255,255,.95);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--ink-3);margin-bottom:1rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-3)}
+.card-foot .mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;
+  padding:.24rem .55rem;font-size:.8rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#b65b16}
+.icon-btn.is-saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2.4rem 1rem;font-size:.95rem;
+}
+
+/* 关于 / 双栏 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.feature-list li{display:flex;gap:.75rem;align-items:flex-start}
+.feature-list .ico{
+  flex:none;width:30px;height:30px;border-radius:9px;
+  background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.82rem;
+}
+.feature-list b{display:block;font-size:.97rem;margin-bottom:.1rem}
+.feature-list span{font-size:.88rem;color:var(--ink-3)}
+
+/* 服务网格 */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd3e8}
+.svc .num{
+  display:inline-block;font-size:.75rem;font-weight:800;color:var(--accent);
+  background:var(--accent-soft);border-radius:6px;padding:.1rem .45rem;margin-bottom:.7rem;letter-spacing:.05em;
+}
+.svc h3{font-size:1rem}
+.svc p{font-size:.87rem;color:var(--ink-3);margin-bottom:0}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.1rem;top:.4rem;
+  width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.04em}
+.timeline h3{font-size:.99rem;margin:.15rem 0 .25rem}
+.timeline p{font-size:.88rem;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq{max-width:52rem;margin-inline:auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;text-align:left;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{flex:none;transition:transform .25s;color:var(--brand-2);font-size:.85rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--ink-3)}
+
+/* 数据条 */
+.metrics{
+  background:linear-gradient(135deg,var(--brand),#2a6aa3);
+  color:#fff;border-radius:18px;padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.metrics b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.metrics span{font-size:.85rem;opacity:.86}
+
+/* 新闻列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1.05rem 1.2rem;display:flex;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#bfd3e8;box-shadow:var(--shadow);transform:translateX(3px)}
+.news-date{
+  flex:none;width:4.4rem;text-align:center;border-right:1px solid var(--line);padding-right:1rem;
+}
+.news-date b{display:block;font-size:1.2rem;color:var(--brand);line-height:1.2}
+.news-date span{font-size:.75rem;color:var(--ink-3)}
+.news-item h3{font-size:.98rem;margin:0 0 .2rem}
+.news-item p{font-size:.86rem;color:var(--ink-3);margin:0}
+
+/* CTA */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:2.4rem 1.8rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.75rem)}
+.cta p{color:var(--ink-3);max-width:36rem;margin-inline:auto}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.2rem}
+
+/* footer */
+.site-footer{background:#132a42;color:#c9d8e6;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+.site-footer p{font-size:.86rem;color:#a9bfd3}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c9d8e6;font-size:.87rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#93a9bd;
+}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#17232f;color:#fff;font-size:.88rem;padding:.65rem 1.1rem;border-radius:10px;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(29,78,137,.12);padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.7rem .6rem}
+  .nav-toggle{display:inline-flex}
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;gap:1.8rem}
+  .hero-badge{left:.6rem}
+  .hero-stats{gap:1.2rem}
+  .hero-stats li{min-width:5.4rem}
+  .card-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr;padding:1.7rem 1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-count{width:100%;margin-left:0}
+  .news-item{flex-direction:column;align-items:flex-start;gap:.5rem}
+  .news-date{width:auto;border-right:0;border-bottom:1px solid var(--line);padding:0 0 .35rem;text-align:left}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">镥</span>
+      <span>镥镥六六网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"></span> 导航
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">平台服务</a></li>
+        <li><a href="#insight">内容精选</a></li>
+        <li><a href="#milestones">发展历程</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><span class="dot" aria-hidden="true"></span>数字生活资讯与品牌服务</span>
+        <h1>镥镥六六网：把数字生活资讯讲清楚的<em>内容与服务品牌</em></h1>
+        <p class="lede">镥镥六六网以“让每一次浏览都有收获”为出发点，围绕数字生活方式、行业观察与实用指南持续输出内容，并为品牌与个人提供内容共建、社群连接与信息服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insight">浏览内容精选</a>
+          <a class="btn btn-ghost" href="#services">了解平台服务</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>7 年</b><span>持续运营</span></li>
+          <li><b>4,800+</b><span>原创内容</span></li>
+          <li><b>26 万</b><span>月度读者</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="镥镥六六网内容团队在采光良好的编辑空间中协作讨论选题" width="900" height="675" loading="eager">
+        <div class="hero-badge">
+          <span class="ring" aria-hidden="true">66</span>
+          <span><b>编辑开放日</b>每季度与读者面对面</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">关于镥镥六六网</p>
+        <h2>一个把信息整理成可用内容的平台</h2>
+        <p>镥镥六六网创立于二〇一九年，最初的形态是一份每周更新的数字生活观察简报，随后逐步扩展为集内容精选、行业观察、实用指南与品牌服务于一体的综合信息站点。我们不追逐短期的流量热点，而是把注意力放在“读者读完能不能用上”这件事上。</p>
+        <p>在镥镥六六网，每一篇内容都要经过选题评估、资料核对与可用性复核三道流程。编辑团队相信，清晰的结构和有依据的叙述，比堆砌形容词更有价值，这也成为平台长期坚持的写作标准。</p>
+        <ul class="feature-list">
+          <li><span class="ico" aria-hidden="true">01</span><div><b>内容有出处</b><span>重要数据与结论均标注来源与时间，便于读者自行复核。</span></div></li>
+          <li><span class="ico" aria-hidden="true">02</span><div><b>结构可检索</b><span>按主题与场景双维度归类，让信息更容易被找到和复用。</span></div></li>
+          <li><span class="ico" aria-hidden="true">03</span><div><b>表达不夸张</b><span>以平实语言描述事实与判断，避免夸大与模糊表述。</span></div></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="镥镥六六网编辑与外部作者围坐讨论内容排期表" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">平台服务</p>
+        <h2>镥镥六六网提供哪些服务</h2>
+        <p>围绕内容生产与信息连接，平台形成了四条相对稳定的服务线，覆盖个人读者与机构伙伴两类需求。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="num">SERVICE 01</span>
+          <h3>内容精选与导读</h3>
+          <p>由编辑团队从大量信息中筛出值得关注的部分，并补充背景与要点提示，帮助读者快速判断。适合时间有限但希望跟上变化的人。</p>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 02</span>
+          <h3>行业观察报告</h3>
+          <p>针对数字生活相关领域做阶段性梳理，形成可引用的观察报告，包含趋势判断、典型样本与待解问题，常用于内部讨论与方案准备。</p>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 03</span>
+          <h3>实用指南库</h3>
+          <p>把复杂操作拆成可执行的步骤，覆盖工具选择、流程搭建与常见误区。每条指南都强调适用边界，避免读者误用。</p>
+        </article>
+        <article class="svc">
+          <span class="num">SERVICE 04</span>
+          <h3>品牌内容共建</h3>
+          <p>与机构伙伴共同策划专题内容，坚持署名透明与内容标准一致。合作内容会明确标识，不影响平台既有判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">内容精选</p>
+        <h2>近期值得一读的镥镥六六网内容</h2>
+        <p>以下内容由编辑团队定期更新，可按主题筛选或直接搜索关键词。卡片上的点赞与收藏会在当前页面即时反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-field">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="searchInput" placeholder="搜索标题或标签，例如：工具、社群" aria-label="搜索内容">
+        </label>
+        <div class="tags" id="tagGroup" role="group" aria-label="主题筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="行业观察" aria-pressed="false">行业观察</button>
+          <button class="tag-btn" data-tag="实用指南" aria-pressed="false">实用指南</button>
+          <button class="tag-btn" data-tag="社群" aria-pressed="false">社群</button>
+          <button class="tag-btn" data-tag="工具" aria-pressed="false">工具</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 6 篇内容</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="行业观察" data-title="数字内容消费的五个细微变化">
+          <div class="card-media">
+            <span class="card-tag">行业观察</span>
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="多人在开放工作站查看数据看板，讨论数字内容消费变化" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>数字内容消费的五个细微变化</h3>
+            <p>从阅读时长到收藏行为，编辑部把近期观察到的五个细节整理成一份可对照的清单。</p>
+            <div class="card-foot">
+              <span>11 月 24 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="实用指南" data-title="如何搭一份可维护的信息清单">
+          <div class="card-media">
+            <span class="card-tag">实用指南</span>
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的笔记本与清单，用于构建可维护的信息整理系统" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>如何搭一份可维护的信息清单</h3>
+            <p>清单本身不是目的。指南从字段设计、更新频率和退出机制三个角度，说明如何避免清单越写越乱。</p>
+            <div class="card-foot">
+              <span>11 月 18 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社群" data-title="小规模社群的运营节奏">
+          <div class="card-media">
+            <span class="card-tag">社群</span>
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="小规模社群成员在长桌旁交流，体现社群运营的现场氛围" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>小规模社群的运营节奏</h3>
+            <p>人数不多时，运营的重点从“活跃”转向“稳定”。文章给出一个以月为单位的节奏模板。</p>
+            <div class="card-foot">
+              <span>11 月 12 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="74" aria-pressed="false">♥ <span>74</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="工具" data-title="选工具前先问的三个问题">
+          <div class="card-media">
+            <span class="card-tag">工具</span>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="笔记本屏幕展示数据面板，用于说明选择工具前的评估思路" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>选工具前先问的三个问题</h3>
+            <p>功能列表容易让人眼花。先回答成本、替换与协作三个问题，往往比试用十款软件更有效。</p>
+            <div class="card-foot">
+              <span>11 月 5 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="151" aria-pressed="false">♥ <span>151</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="行业观察" data-title="内容团队如何做季度复盘">
+          <div class="card-media">
+            <span class="card-tag">行业观察</span>
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="团队在白板前进行季度复盘讨论，整理内容策略要点" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>内容团队如何做季度复盘</h3>
+            <p>复盘不是把数据念一遍。镥镥六六网编辑部分享了一套用问题驱动复盘的流程。</p>
+            <div class="card-foot">
+              <span>10 月 28 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="63" aria-pressed="false">♥ <span>63</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="实用指南" data-title="把长文读短的四步笔记法">
+          <div class="card-media">
+            <span class="card-tag">实用指南</span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="纸笔与打印资料并排摆放，示意长文阅读的四步笔记方法" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>把长文读短的四步笔记法</h3>
+            <p>先记结论，再记依据，最后写一句自己的判断。方法简单，但坚持下来能省不少回看时间。</p>
+            <div class="card-foot">
+              <span>10 月 20 日</span>
+              <span class="mini-actions">
+                <button class="icon-btn like-btn" type="button" data-count="112" aria-pressed="false">♥ <span>112</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="milestones" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">发展历程</p>
+        <h2>镥镥六六网走过的几个阶段</h2>
+        <p>从一份内部简报成长为公开站点，平台的方向始终围绕“信息是否可用”展开。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2019-06">2019 年 6 月</time>
+          <h3>从一份周更简报开始</h3>
+          <p>最初只有三位编辑，用邮件形式向一百多位读者发送数字生活观察，确立了“先核实再表达”的基本准则。</p>
+        </li>
+        <li>
+          <time datetime="2021-03">2021 年 3 月</time>
+          <h3>站点上线与栏目成型</h3>
+          <p>内容从邮件迁移至网页，形成行业观察、实用指南与社群三个固定栏目，检索与归档能力首次建立。</p>
+        </li>
+        <li>
+          <time datetime="2023-09">2023 年 9 月</time>
+          <h3>实用指南库独立运营</h3>
+          <p>指南类内容积累到一定规模后单独成库，并引入外部作者共同维护，建立了统一的事实核对清单。</p>
+        </li>
+        <li>
+          <time datetime="2026-01">2026 年 1 月</time>
+          <h3>品牌服务与内容标准并行</h3>
+          <p>平台开始为机构伙伴提供内容共建服务，同时公开内容合作标识规则，保持编辑判断与商业合作的边界清晰。</p>
+        </li>
+      </ol>
+      <div class="metrics" style="margin-top:2rem">
+        <div><b>4,800+</b><span>累计原创内容</span></div>
+        <div><b>26 万</b><span>月度访问读者</span></div>
+        <div><b>36 位</b><span>签约与外部作者</span></div>
+        <div><b>98.2%</b><span>内容复核通过率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">资讯动态</p>
+        <h2>来自镥镥六六网的最新消息</h2>
+        <p>平台公告、内容更新与线下活动信息会在这里集中发布。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b><span>2026.12</span></div>
+          <div>
+            <h3>镥镥六六网年度内容盘点专题开启</h3>
+            <p>编辑部将用四周时间回看全年内容，梳理被反复引用的观察与指南，并公开部分选题背后的判断过程。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>2026.11</span></div>
+          <div>
+            <h3>实用指南库新增“信息整理”专题</h3>
+            <p>新增十二篇指南，覆盖清单设计、笔记归档与定期清理三个方向，全部附有可执行的检查项。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>2026.11</span></div>
+          <div>
+            <h3>第四季度编辑开放日报名说明</h3>
+            <p>本季度开放日以“内容如何被核对”为主题，面向读者开放四十个名额，现场设提问与交流环节。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>17</b><span>2026.10</span></div>
+          <div>
+            <h3>关于内容合作标识规则的更新</h3>
+            <p>平台进一步明确合作内容的标注位置与措辞，确保读者在阅读前即可识别内容属性。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于镥镥六六网的问答</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">镥镥六六网的内容来源是什么？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>内容主要来自编辑团队的自主选题、签约作者的投稿以及公开资料的整理。所有涉及数据与结论的部分，都会在文末标注来源与核对时间，方便读者自行查证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向镥镥六六网投稿？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可通过页脚的投稿邮箱提交选题说明与写作样例。编辑部通常在五个工作日内回复，通过后会一同确认结构与事实核对清单，再进入写作阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">合作内容会影响编辑判断吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。合作内容会带有明确标识，且同样需要通过选题评估与事实核对。平台保留对合作内容结构与表述提出修改的权利，也保留不发布的权利。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会被保存吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>当前页面的点赞与收藏仅作为即时交互反馈，状态保存在本地浏览器中，关闭页面后不会同步到服务器。重新打开时数字会恢复初始值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样联系镥镥六六网？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可在页脚找到联系邮箱与工作时间说明。涉及内容纠错的来信会优先处理，编辑部会在核对后于原文标注更新记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>和镥镥六六网一起，把信息变成可用的判断</h2>
+        <p>订阅每周内容简报，或把这篇页面分享给同样关注数字生活的朋友。我们会在每个重要节点，带来一份结构清晰的观察。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+          <a class="btn btn-ghost" href="#insight">回到内容精选</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>镥镥六六网</h3>
+        <p>数字生活资讯与品牌服务平台。我们相信清晰的信息结构能让判断更从容，也愿意把这份耐心放进每一篇内容里。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">平台服务</a></li>
+          <li><a href="#insight">内容精选</a></li>
+          <li><a href="#milestones">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#insight">实用指南</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@lu66wang.com">hello@lu66wang.com</a></li>
+          <li><a href="mailto:tougao@lu66wang.com">tougao@lu66wang.com（投稿）</a></li>
+          <li><a href="#faq">工作日 10:00 - 18:00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 镥镥六六网 保留所有权利</span>
+      <span>内容标准公开 · 合作标识透明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagGroup = document.getElementById('tagGroup');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterCount = document.getElementById('filterCount');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchText = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var old = document.getElementById('emptyState');
+    if(old) old.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.id = 'emptyState';
+      div.className = 'empty-state';
+      div.textContent = '没有找到匹配的内容，试试其他关键词或切换主题标签。';
+      document.getElementById('cardGrid').appendChild(div);
+    }
+    filterCount.textContent = '共 ' + shown + ' 篇内容';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagGroup.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        span.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-liked');
+      }else{
+        span.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-liked');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('is-saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 8) + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'镥镥六六网', text:'数字生活资讯与品牌服务平台', url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制本页链接，发送给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                      </html>
