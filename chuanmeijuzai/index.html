@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒剧在线mv红桃_传媒剧在线mv红桃资源观看_红桃MV剧集在线平台</title>
+<meta name="description" content="传媒剧在线mv红桃是专注剧集与MV内容聚合的在线平台，提供传媒剧在线mv红桃高清观看、剧单推荐与花絮解析。">
+<meta name="keywords" content="传媒剧在线mv红桃,红桃MV,传媒剧在线,剧集在线观看,红桃MV剧集">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="传媒剧在线mv红桃_传媒剧在线mv红桃资源观看_红桃MV剧集在线平台">
+<meta property="og:description" content="传媒剧在线mv红桃聚合剧集、MV与花絮内容，提供选片导航、热度榜与创作者解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7a1f4a;
+  --brand-2:#b23a6f;
+  --brand-3:#e78ab4;
+  --accent:#1b6b6b;
+  --accent-soft:#e6f2f1;
+  --ink:#1d1a22;
+  --ink-2:#4a4452;
+  --ink-3:#7b7484;
+  --line:#e6e1ea;
+  --bg:#fbf9fc;
+  --bg-2:#f3eef7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(46,22,40,.09);
+  --shadow-sm:0 4px 14px rgba(46,22,40,.07);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-3);color:#2a0b1c;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,249,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:1.6rem;height:1.6rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-3),var(--brand-2) 60%,var(--brand));
+  box-shadow:0 2px 8px rgba(122,31,74,.35);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--bg-2);border:1px solid var(--line);color:var(--ink);
+  padding:.45rem .7rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;align-items:center;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--bg-2);color:var(--brand);text-decoration:none;}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.5rem;}
+.search-box input{
+  width:11.5rem;padding:.5rem .75rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:.9rem;
+}
+.search-box button{
+  padding:.5rem .85rem;border:none;border-radius:10px;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-size:.88rem;font-weight:600;
+}
+.search-box button:hover{filter:brightness(1.08);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(231,138,180,.28),transparent 70%),
+    radial-gradient(700px 380px at 92% 0%,rgba(27,107,107,.16),transparent 70%),
+    linear-gradient(180deg,var(--bg-2),var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:3.4rem 0 3rem;
+}
+.badge{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid rgba(122,31,74,.22);
+  padding:.32rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:0 0 .9rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{margin:0 0 1.4rem;color:var(--ink-2);font-size:1.03rem;max-width:36rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.2rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(122,31,74,.28);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:rgba(122,31,74,.28);}
+.btn-ghost:hover{background:var(--bg-2);text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.1rem;}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-visual figcaption{
+  padding:.7rem .95rem;font-size:.83rem;color:var(--ink-3);background:#fff;
+}
+
+/* sections */
+section{padding:3.2rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;line-height:1.35;}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem;}
+.kicker{
+  font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin:.2rem 0 1rem;}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+  box-shadow:var(--shadow-sm);
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(46,22,40,.13);border-color:rgba(178,58,111,.32);}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .tagline{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(29,26,34,.72);color:#fff;font-size:.74rem;
+  padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.89rem;}
+.meta-row{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap;}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.mini-btn.is-on{background:#fdeef5;border-color:var(--brand-3);color:var(--brand);font-weight:700;}
+.mini-btn.is-liked{background:#eaf6f4;border-color:#9ed3cd;color:var(--accent);font-weight:700;}
+.mini-btn:active{transform:scale(.97);}
+
+/* featured big */
+.feature-band{background:linear-gradient(180deg,#fff,var(--bg));border-block:1px solid var(--line);}
+.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.feature-copy h2{margin-top:0;}
+.feature-copy ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem;}
+.feature-copy li{margin-bottom:.45rem;}
+.feature-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.05rem;position:relative;box-shadow:var(--shadow-sm);
+  transition:.22s;
+}
+.step:hover{transform:translateY(-3px);border-color:rgba(27,107,107,.35);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:.75rem;right:.9rem;
+  font-size:1.5rem;font-weight:800;color:rgba(122,31,74,.14);
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* quote / editorial */
+.editorial{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;
+}
+.quote{
+  background:var(--accent-soft);border:1px solid #cfe6e3;border-radius:var(--radius);
+  padding:1.1rem 1.15rem;
+}
+.quote p{margin:0 0 .6rem;font-size:.93rem;color:#14373a;}
+.quote footer{font-size:.82rem;color:#3c6b6b;font-weight:600;}
+
+/* faq */
+.faq{max-width:52rem;display:flex;flex-direction:column;gap:.65rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem .95rem;
+  transition:.2s;
+}
+.faq details[open]{border-color:rgba(178,58,111,.35);box-shadow:var(--shadow-sm);}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.7rem 0;font-size:.95rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2);}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#5e1637 65%,#1b5a5a);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,2.2vw,1.7rem);}
+.cta p{margin:0 auto 1.4rem;max-width:44rem;color:rgba(255,255,255,.88);font-size:.96rem;}
+.cta .btn-primary{background:#fff;color:var(--brand);}
+.cta .btn-primary:hover{background:#fdeef5;}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);}
+
+/* footer */
+.site-footer{background:#241b26;color:#cfc6d4;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cfc6d4;}
+.site-footer a:hover{color:var(--brand-3);}
+.site-footer p{font-size:.88rem;color:#b6acbc;margin:0 0 .7rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a79daf;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#241b26;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(122,31,74,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0;}
+  .feature-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .editorial{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .header-inner{flex-wrap:wrap;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.6rem 0 .4rem;border-top:1px dashed var(--line);margin-top:.5rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;}
+  .search-box{width:100%;margin:.6rem 0 .2rem;}
+  .search-box input{flex:1;width:auto;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  section{padding:2.3rem 0;}
+  .cta{padding:1.8rem 1.2rem;border-radius:18px;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="传媒剧在线mv红桃 首页">
+      <span class="dot" aria-hidden="true"></span>
+      传媒剧在线mv红桃
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#programs">剧集与MV</a>
+      <a href="#featured">本周精选</a>
+      <a href="#guide">观看指南</a>
+      <a href="#voices">观剧手记</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px;">搜索剧集或MV</label>
+      <input id="q" type="search" placeholder="搜索剧名 / MV / 花絮" autocomplete="off">
+      <button id="searchBtn" type="button">筛选</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">传媒剧在线mv红桃 · 内容聚合</span>
+        <h1 id="hero-title">传媒剧在线mv红桃：把<em>剧集</em>与<em>MV</em>放进同一张片单</h1>
+        <p class="lead">传媒剧在线mv红桃面向喜欢连续剧叙事与音乐影像的观众，把长线剧集、短篇MV与幕后花絮整理成可检索、可收藏、可随进度追更的在线观看入口。选片不再靠随手翻，而是一路看清主题、节奏与看点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">浏览全部片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>128+</strong><span>剧集与MV条目</span></div>
+          <div class="stat"><strong>24部</strong><span>本周热度上升</span></div>
+          <div class="stat"><strong>9类</strong><span>题材标签导航</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/hongtaomv01/960/600" alt="传媒剧在线mv红桃首页主视觉，观众在暖光下浏览剧集与MV片单" loading="lazy" width="960" height="600">
+        <figcaption>首页主视觉：剧集长镜头与MV舞台影像交错排列，便于快速判断内容风格。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Content Library</span>
+        <h2 id="programs-title">传媒剧在线mv红桃剧集与MV片单</h2>
+        <p>按题材标签筛选，或直接搜索关键词定位内容。每条片单都标注了类型、篇幅与推荐理由，方便你在通勤、午休或周末整块时间里做出选择。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="题材筛选">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="剧集" role="tab" aria-selected="false">剧集</button>
+        <button class="chip" data-filter="MV" role="tab" aria-selected="false">MV</button>
+        <button class="chip" data-filter="花絮" role="tab" aria-selected="false">花絮</button>
+        <button class="chip" data-filter="纪实" role="tab" aria-selected="false">纪实</button>
+        <button class="chip" data-filter="都市" role="tab" aria-selected="false">都市</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部内容，共 6 条精选片单。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="剧集 都市" data-title="旧城邮局 传媒剧在线mv红桃长线剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv02/720/450" alt="剧集旧城邮局海报，黄昏中的老式邮筒与霓虹招牌" loading="lazy" width="720" height="450">
+            <span class="tagline">长线剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧城邮局》· 都市长线叙事</h3>
+            <p>以一座老邮局为轴，串起十二封跨年份的信件。节奏偏慢，适合喜欢细节铺陈的观众。</p>
+            <div class="meta-row"><span>12集</span><span>都市 / 群像</span><span>更新至第9集</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="86">♥ 喜欢 <span class="n">86</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="MV" data-title="红桃夜班车 MV 音乐影像">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv03/720/450" alt="红桃夜班车MV封面，夜色车窗外的城市灯光流动" loading="lazy" width="720" height="450">
+            <span class="tagline">音乐影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《红桃夜班车》MV · 城市夜色影像</h3>
+            <p>四分半钟的单线镜头，从车窗到站台，把一段夜路唱成一条情绪曲线。</p>
+            <div class="meta-row"><span>4分36秒</span><span>MV / 夜景</span><span>本周新上</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="142">♥ 喜欢 <span class="n">142</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="花絮" data-title="镜头之外 传媒剧在线mv红桃拍摄花絮">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv04/720/450" alt="剧组拍摄花絮画面，导演监视器与场记板特写" loading="lazy" width="720" height="450">
+            <span class="tagline">幕后花絮</span>
+          </div>
+          <div class="card-body">
+            <h3>《镜头之外》· 拍摄现场手记</h3>
+            <p>记录一次雨夜外景的重拍过程，从调度到灯位，看得出剧组如何把一个镜头磨到顺滑。</p>
+            <div class="meta-row"><span>8集</span><span>花絮 / 记录</span><span>可连看</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="57">♥ 喜欢 <span class="n">57</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="回声车站 悬疑短剧">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv05/720/450" alt="悬疑短剧回声车站画面，站台深处的空旷通道" loading="lazy" width="720" height="450">
+            <span class="tagline">短剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《回声车站》· 悬疑短剧</h3>
+            <p>每集八分钟，靠声音线索推进。适合碎片时间，但建议按顺序观看以免丢失伏笔。</p>
+            <div class="meta-row"><span>8集</span><span>悬疑 / 短篇</span><span>已完结</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="113">♥ 喜欢 <span class="n">113</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="MV 都市" data-title="午后三点的信 MV">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv06/720/450" alt="午后三点的信MV画面，阳光落在木质桌面的信封上" loading="lazy" width="720" height="450">
+            <span class="tagline">音乐影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《午后三点的信》MV · 轻柔叙事</h3>
+            <p>以信件为线索的三段式影像，色调明亮，适合下午整理情绪时播放。</p>
+            <div class="meta-row"><span>3分52秒</span><span>MV / 生活</span><span>本周热门</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="98">♥ 喜欢 <span class="n">98</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪实 剧集" data-title="一镜一城 城市影像纪实">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/hongtaomv07/720/450" alt="城市影像纪实画面，俯瞰街区与步行视角字幕叠加" loading="lazy" width="720" height="450">
+            <span class="tagline">纪实内容</span>
+          </div>
+          <div class="card-body">
+            <h3>《一镜一城》· 城市影像纪实</h3>
+            <p>用长镜头记录一条街的一天，从早点摊到末班车，观察城市如何缓慢换气。</p>
+            <div class="meta-row"><span>6集</span><span>纪实 / 城市</span><span>更新至第4集</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-likes="74">♥ 喜欢 <span class="n">74</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="filter-note" id="emptyNote" hidden>没有找到匹配的片单，换个关键词试试，或清空筛选后浏览全部。</p>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" class="feature-band" aria-labelledby="featured-title">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <span class="kicker">Weekly Pick</span>
+        <h2 id="featured-title">本周精选：传媒剧在线mv红桃如何看一部片</h2>
+        <p>这一周我们把《红桃夜班车》与《旧城邮局》放在一起推荐，理由是它们在情绪节奏上互补：一个用影像速度推进，一个用叙事密度沉淀。看片之前先看节奏，往往比先看简介更有效。</p>
+        <ul>
+          <li><strong>先看时长</strong>：MV适合三到五分钟的完整情绪体验，剧集则建议留出半小时以上。</li>
+          <li><strong>再看标签</strong>：都市、悬疑、纪实三类标签在本周的更新最集中。</li>
+          <li><strong>最后看脉络</strong>：连续更新的内容建议从首集开始，避免跳集丢线索。</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.2rem;margin-bottom:0;">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="favFeature" type="button">收藏本期精选</button>
+        </div>
+      </div>
+      <figure class="feature-img" style="margin:0;">
+        <img src="https://picsum.photos/seed/hongtaomv08/900/620" alt="本周精选推荐封面，剧照拼贴展示MV夜景与剧集室内场景" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guide-title">四步找到适合你的传媒剧在线mv红桃内容</h2>
+        <p>把选片拆成四步，能显著减少来回试看的时间。以下流程在桌面端与移动端都适用，顺序也可以按自己的习惯调整。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确时长</h3>
+          <p>先确定这次能拿出多少时间。十分钟以内优先MV与短剧，半小时以上再考虑长线剧集。</p>
+        </div>
+        <div class="step">
+          <h3>锁定题材</h3>
+          <p>用题材标签缩小范围。都市与纪实偏日常感受，悬疑更依赖线索连贯，按状态挑选更省力。</p>
+        </div>
+        <div class="step">
+          <h3>查看看点</h3>
+          <p>片单里都标注了节奏与看点，先读一句总结，再决定是否点进去，避免凭封面判断。</p>
+        </div>
+        <div class="step">
+          <h3>收藏追更</h3>
+          <p>点收藏把内容留进片单队列，更新时集中处理，不必每次重新搜索传媒剧在线mv红桃。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Notes &amp; Reviews</span>
+        <h2 id="voices-title">观剧手记：影像与叙事的几种看法</h2>
+        <p>来自内容编辑与观众的短评汇总，围绕剧集结构、MV镜头语言与花絮价值，给出具体而非笼统的判断。</p>
+      </div>
+      <div class="editorial">
+        <article class="quote">
+          <p>《旧城邮局》好看的地方在于它不急着解释人物，而是让物件先说话。信封、邮戳、柜台上的旧台灯，这些东西自己会积累情绪。</p>
+          <footer>— 内容编辑 · 林昭</footer>
+        </article>
+        <article class="quote">
+          <p>《红桃夜班车》的镜头几乎没有剪辑跳点，难度在于让观众不觉得长。它靠光源变化撑起时间感，这是MV里少见的处理方式。</p>
+          <footer>— 影像观察 · 何渡</footer>
+        </article>
+        <article class="quote">
+          <p>花絮的最大价值不是揭秘，而是让人理解一个镜头为何要重拍十遍。看完再看正片，注意力会落在正确的地方。</p>
+          <footer>— 观众来信 · 苏米</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于传媒剧在线mv红桃的常见问题</h2>
+        <p>以下问题覆盖内容范围、更新节奏与使用方式，点击任意条目即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>传媒剧在线mv红桃包含哪些类型的内容？</summary>
+          <p>主要包含长线剧集、短篇剧集、音乐影像（MV）、拍摄花絮与城市纪实五类。每类都带有题材标签，可通过页面顶部的筛选与搜索框快速定位。</p>
+        </details>
+        <details>
+          <summary>片单更新节奏是怎样的？</summary>
+          <p>剧集类内容按周更新，MV与花絮根据排期不定期上架。页面会标注「更新至第几集」或「本周新上」，方便判断是否值得立即观看或加入收藏。</p>
+        </details>
+        <details>
+          <summary>如何快速找到我想看的那一条？</summary>
+          <p>使用顶部搜索框输入剧名、MV名称或关键词，结果会即时过滤。若没有命中，可先清空搜索词，再用题材标签重新缩小范围。</p>
+        </details>
+        <details>
+          <summary>收藏与喜欢有什么区别？</summary>
+          <p>「喜欢」用于表达对单条内容的评价，数字会随点击变化；「收藏」用于把内容放进自己的待看队列，状态会保持显示。两者可以同时使用。</p>
+        </details>
+        <details>
+          <summary>为什么建议先看花絮再决定是否追剧？</summary>
+          <p>花絮通常会暴露作品的节奏与制作侧重。若花絮里的现场调度让你觉得舒服，正片的观看体验往往也会更连贯，这是一种低成本的判断方法。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把下一部片放进你的片单</h2>
+        <p>浏览传媒剧在线mv红桃的完整片单，按题材与时长挑选内容，收藏后随时回来继续。内容会持续补充，别忘了回来看看本周的新条目。</p>
+        <div class="hero-actions" style="justify-content:center;margin-bottom:0;">
+          <a class="btn btn-primary" href="#programs">回到片单</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>传媒剧在线mv红桃</h3>
+        <p>聚焦剧集与MV内容聚合，帮助观众按节奏、题材与时长做出更清晰的选片判断。内容持续更新，欢迎收藏常看。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#programs">剧集与MV片单</a></li>
+          <li><a href="#featured">本周精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#voices">观剧手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材标签</h3>
+        <ul>
+          <li><a href="#programs">都市叙事</a></li>
+          <li><a href="#programs">悬疑短剧</a></li>
+          <li><a href="#programs">音乐影像 MV</a></li>
+          <li><a href="#programs">城市纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">选片四步法</a></li>
+          <li><a href="#featured">收藏与喜欢说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 传媒剧在线mv红桃 · 专注剧集与MV内容聚合</span>
+      <span>内容与数据仅供参考，请以实际观看页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"传媒剧在线mv红桃",
+  "alternateName":"传媒剧在线mv红桃剧集与MV聚合平台",
+  "url":"https://example.com/",
+  "description":"传媒剧在线mv红桃是专注剧集与MV内容聚合的在线平台，提供传媒剧在线mv红桃高清观看、剧单推荐与花絮解析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '菜单 ☰';
+        }
+        mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+        a.classList.add('is-active');
+      });
+    });
+  }
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var matchCat = (currentFilter === 'all') || cat.indexOf(currentFilter) !== -1;
+      var matchKw = (!kw) || title.toLowerCase().indexOf(kw) !== -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(filterNote){
+      filterNote.textContent = '当前显示' + (currentFilter === 'all' ? '全部内容' : '「' + currentFilter + '」内容') +
+        (kw ? '，关键词「' + kw + '」' : '') + '，共 ' + shown + ' 条精选片单。';
+    }
+    if(emptyNote) emptyNote.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){ searchBtn.addEventListener('click', applyFilter); }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes') || '0', 10);
+    var num = btn.querySelector('.n');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var val = liked ? base + 1 : base;
+      if(num) num.textContent = val;
+      btn.classList.toggle('is-liked', liked);
+      showToast(liked ? '已加入喜欢，数字 +1' : '已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('is-on', on);
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到你的片单' : '已取消收藏');
+    });
+  });
+
+  var favFeature = document.getElementById('favFeature');
+  if(favFeature){
+    var fOn = false;
+    favFeature.addEventListener('click', function(){
+      fOn = !fOn;
+      favFeature.textContent = fOn ? '★ 已收藏本期精选' : '收藏本期精选';
+      favFeature.classList.toggle('is-on', fOn);
+      showToast(fOn ? '本期精选已收藏' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+    });
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 搜索快捷提示 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
